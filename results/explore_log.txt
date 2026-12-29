@@ -1,0 +1,14 @@
+sigma [0.0995 0.1304 0.0866 0.1227 0.3051 0.1882 0.0675]
+--- V0 baseline ---
+V0 SimpleMKKM                      ACC 58.17±1.67  NMI 56.84  Pur 59.35  ARI 40.45
+--- V1 kernel weight sharpening (post-hoc) ---
+V1 sharpening tau=0.5              ACC 55.30±1.40  NMI 54.25  Pur 56.19  ARI 36.97
+V1 sharpening tau=1.5              ACC 51.48±1.58  NMI 51.62  Pur 52.86  ARI 34.11
+V1 sharpening tau=2.0              ACC 41.65±2.00  NMI 42.73  Pur 43.60  ARI 24.30
+V1 sharpening tau=3.0              ACC 35.81±1.78  NMI 37.13  Pur 38.32  ARI 18.69
+--- V3 pseudo-label kernel re-alignment (1 step) ---
+ alignment a = [13880.8  8588.6 16789.9 10683.5  5015.4  7806.3 17077.5]
+V3 realign power=1.0               ACC 40.49±0.88  NMI 42.71  Pur 41.94  ARI 24.18
+   g= [0.1739 0.1076 0.2103 0.1338 0.0628 0.0978 0.2139]
+V3 realign power=2.0               ACC 38.92±0.92  NMI 40.89  Pur 40.26  ARI 22.35
+   g= [0.1852 0.0709 0.271  0.1097 0.0242 0.0586 0.2804]

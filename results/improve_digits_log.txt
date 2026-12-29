@@ -1,0 +1,40 @@
+Digits-MK: n=1797, kernels=15, classes=10
+=== Avg-KKM ===
+    {'ACC': 89.19, 'NMI': 80.59, 'Purity': 89.19, 'ARI': 78.04} time 0.4
+=== MKKM ===
+    {'ACC': 80.83, 'NMI': 74.69, 'Purity': 80.83, 'ARI': 68.62} time 3.7
+=== SimpleMKKM (精确特征分解, 论文实现) ===
+  iter   1: obj=56.5063  max|dSigma|=2.79e-02
+  iter   2: obj=54.2547  max|dSigma|=6.41e-02
+  iter   3: obj=53.4127  max|dSigma|=3.29e-02
+  iter   4: obj=53.0677  max|dSigma|=2.51e-02
+  iter   5: obj=52.9166  max|dSigma|=1.43e-02
+  iter   6: obj=52.8461  max|dSigma|=1.13e-02
+  iter   7: obj=52.8113  max|dSigma|=6.99e-03
+  iter   8: obj=52.7936  max|dSigma|=5.62e-03
+  iter   9: obj=52.7839  max|dSigma|=3.63e-03
+  iter  10: obj=52.7790  max|dSigma|=3.02e-03
+  iter  11: obj=52.7765  max|dSigma|=1.89e-03
+  iter  12: obj=52.7751  max|dSigma|=1.57e-03
+  iter  13: obj=52.7744  max|dSigma|=1.00e-03
+  iter  14: obj=52.7740  max|dSigma|=8.38e-04
+  iter  15: obj=52.7739  max|dSigma|=4.80e-04
+  iter  16: obj=52.7738  max|dSigma|=4.70e-04
+  iter  17: obj=52.7737  max|dSigma|=4.42e-04
+  iter  18: obj=52.7737  max|dSigma|=2.54e-04
+  iter  19: obj=52.7736  max|dSigma|=2.33e-04
+  iter  20: obj=52.7736  max|dSigma|=2.13e-04
+  iter  21: obj=52.7736  max|dSigma|=3.65e-05
+  iter  22: obj=52.7736  max|dSigma|=0.00e+00
+    sigma [0.0517 0.0615 0.0876 0.0562 0.0437 0.0677 0.0823 0.1237 0.0736 0.0561
+ 0.051  0.0605 0.0859 0.0553 0.0431]
+    time 239.0s iter 22 n_eig 392
+    {'ACC': 80.91, 'NMI': 76.88, 'Purity': 80.91, 'ARI': 69.68}
+=== SimpleMKKM + IGR(200) ===
+    {'ACC': 80.67, 'NMI': 76.73, 'Purity': 80.67, 'ARI': 69.35}
+=== F-SimpleMKKM (RSVD+早停) ===
+    time 11.9s iter 14 n_eig 300 max|dsigma|=4.91e-04
+    {'ACC': 80.89, 'NMI': 76.86, 'Purity': 80.89, 'ARI': 69.68}
+=== F-SimpleMKKM + IGR(200) ===
+    {'ACC': 80.67, 'NMI': 76.73, 'Purity': 80.67, 'ARI': 69.34}
+saved improve_digits.json

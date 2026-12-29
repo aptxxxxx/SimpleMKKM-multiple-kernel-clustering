@@ -1,0 +1,16 @@
+Flower17: n=1360, kernels=7, classes=17
+running iteration 1...
+running iteration 2...
+running iteration 3...
+running iteration 4...
+
+[MKKM]      ACC 42.99 +- 1.36 | NMI 44.07 +- 1.25 | Purity 44.58 +- 1.28 | ARI 25.94 +- 1.16
+[MKKM]      time 5.90 s, iter=4
+variation convergence criteria reached 
+
+[SimpleMKKM] ACC 58.71 +- 1.88 | NMI 57.13 +- 0.89 | Purity 59.86 +- 1.83 | ARI 40.86 +- 1.25
+[SimpleMKKM] time 137.60 s, iterations=26
+[SimpleMKKM] Sigma: 0.0995 0.1304 0.0866 0.1227 0.3051 0.1882 0.0675 
+[SimpleMKKM] Objective: 37.578 32.737 28.473 27.742 27.481 27.400 27.366 27.353 27.348 27.345 27.344 27.344 27.344 27.343 27.343 27.343 27.343 27.343 27.343 27.343 27.343 27.343 27.343 27.343 27.343 27.343 
+
+saved official_result_flower17.mat

@@ -1,0 +1,11 @@
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+h5py>=3.10
+pillow>=10.0
+pymupdf>=1.24
+
+# 说明：以上为运行 run_reproduce.py / run_improve.py / make_figures.py / make_terminal_shots.py 所需。
+# 若需重新生成报告 docx，另需：python-docx>=1.1
+# 官方 MATLAB 代码的交叉验证需要 MATLAB（本作业使用 R2024a），不需要任何附加工具箱。

@@ -1,0 +1,53 @@
+=== A0: exact SimpleMKKM (cached) ===
+    {'ACC': 58.17, 'NMI': 56.84, 'Purity': 59.35, 'ARI': 40.45}
+=== A1: RSVD 加速 (不早停) ===
+  iter   1: obj=32.737683 max|dSigma|=9.31e-02
+  iter   2: obj=28.471967 max|dSigma|=1.38e-01
+  iter   3: obj=27.742892 max|dSigma|=4.60e-02
+  iter   4: obj=27.480218 max|dSigma|=3.90e-02
+  iter   5: obj=27.399554 max|dSigma|=2.27e-02
+  iter   6: obj=27.364619 max|dSigma|=1.54e-02
+  iter   7: obj=27.352512 max|dSigma|=9.90e-03
+  iter   8: obj=27.346689 max|dSigma|=6.48e-03
+  iter   9: obj=27.344497 max|dSigma|=4.49e-03
+  iter  10: obj=27.343219 max|dSigma|=2.89e-03
+  iter  11: obj=27.342755 max|dSigma|=2.17e-03
+  iter  12: obj=27.342399 max|dSigma|=1.43e-03
+  iter  13: obj=27.342301 max|dSigma|=1.18e-03
+  iter  14: obj=27.342178 max|dSigma|=8.41e-04
+  iter  15: obj=27.342167 max|dSigma|=7.55e-04
+  iter  16: obj=27.342113 max|dSigma|=5.99e-04
+  iter  17: obj=27.342101 max|dSigma|=2.19e-04
+  iter  18: obj=27.342100 max|dSigma|=1.82e-04
+  iter  19: obj=27.342086 max|dSigma|=2.05e-04
+  iter  20: obj=27.342086 max|dSigma|=0.00e+00
+    time 7.9s  iter 20  n_eig 356  obj 27.342086  max|dsigma|=1.73e-04
+    {'ACC': 58.89, 'NMI': 57.11, 'Purity': 60.17, 'ARI': 40.87}
+=== A2: RSVD + 自适应早停 (rel_tol=1e-5) ===
+  iter   1: obj=32.737683 max|dSigma|=9.31e-02
+  iter   2: obj=28.471967 max|dSigma|=1.38e-01
+  iter   3: obj=27.742892 max|dSigma|=4.60e-02
+  iter   4: obj=27.480218 max|dSigma|=3.90e-02
+  iter   5: obj=27.399554 max|dSigma|=2.27e-02
+  iter   6: obj=27.364619 max|dSigma|=1.54e-02
+  iter   7: obj=27.352512 max|dSigma|=9.90e-03
+  iter   8: obj=27.346689 max|dSigma|=6.48e-03
+  iter   9: obj=27.344497 max|dSigma|=4.49e-03
+  iter  10: obj=27.343219 max|dSigma|=2.89e-03
+  iter  11: obj=27.342755 max|dSigma|=2.17e-03
+  iter  12: obj=27.342399 max|dSigma|=1.43e-03
+  iter  13: obj=27.342301 max|dSigma|=1.18e-03
+    time 6.1s  iter 13  n_eig 260  obj 27.342301
+    {'ACC': 59.42, 'NMI': 57.25, 'Purity': 60.46, 'ARI': 41.12}
+=== A3: 精确求解 + 不同重起次数的聚类提取 (IGR) ===
+    T=   1  ACC 54.13±4.23  NMI 54.62  Pur 56.01  ARI 37.68  t=0.01s
+    T=   5  ACC 58.40±1.68  NMI 56.89  Pur 59.39  ARI 40.57  t=0.05s
+    T=  10  ACC 58.60±1.52  NMI 56.87  Pur 59.74  ARI 40.58  t=0.09s
+    T=  20  ACC 59.21±0.95  NMI 57.29  Pur 60.38  ARI 41.00  t=0.17s
+    T=  50  ACC 59.43±0.64  NMI 57.45  Pur 60.43  ARI 41.07  t=0.44s
+    T= 100  ACC 59.57±0.61  NMI 57.59  Pur 60.68  ARI 41.34  t=0.86s
+    T= 200  ACC 59.72±0.41  NMI 57.44  Pur 60.38  ARI 41.13  t=1.71s
+    T= 400  ACC 59.86±0.31  NMI 57.61  Pur 60.54  ARI 41.31  t=3.36s
+=== A4: F-SimpleMKKM (RSVD+早停) + IGR(200) ===
+    ACC 59.67±0.36  NMI 57.52  Pur 60.45  ARI 41.24
+saved improve_flower17.json

@@ -1,0 +1,34 @@
+Flower17: n=1360, kernels=7, classes=17
+Avg-KKM      {'ACC': 0.51, 'NMI': 0.49, 'Purity': 0.52, 'ARI': 0.32} {'ACC': 0.01, 'NMI': 0.01, 'Purity': 0.01, 'ARI': 0.01}
+MKKM         {'ACC': 0.43, 'NMI': 0.44, 'Purity': 0.44, 'ARI': 0.26} {'ACC': 0.02, 'NMI': 0.01, 'Purity': 0.02, 'ARI': 0.01}
+  iter   1: obj=32.7366  max|dSigma|=9.31e-02
+  iter   2: obj=28.4726  max|dSigma|=1.38e-01
+  iter   3: obj=27.7418  max|dSigma|=4.60e-02
+  iter   4: obj=27.4813  max|dSigma|=3.91e-02
+  iter   5: obj=27.3998  max|dSigma|=2.27e-02
+  iter   6: obj=27.3657  max|dSigma|=1.53e-02
+  iter   7: obj=27.3533  max|dSigma|=9.77e-03
+  iter   8: obj=27.3478  max|dSigma|=6.35e-03
+  iter   9: obj=27.3455  max|dSigma|=4.38e-03
+  iter  10: obj=27.3444  max|dSigma|=2.79e-03
+  iter  11: obj=27.3438  max|dSigma|=2.10e-03
+  iter  12: obj=27.3436  max|dSigma|=1.37e-03
+  iter  13: obj=27.3434  max|dSigma|=1.13e-03
+  iter  14: obj=27.3434  max|dSigma|=8.03e-04
+  iter  15: obj=27.3433  max|dSigma|=7.23e-04
+  iter  16: obj=27.3433  max|dSigma|=5.72e-04
+  iter  17: obj=27.3433  max|dSigma|=5.51e-04
+  iter  18: obj=27.3433  max|dSigma|=4.83e-04
+  iter  19: obj=27.3433  max|dSigma|=4.81e-04
+  iter  20: obj=27.3433  max|dSigma|=4.51e-04
+  iter  21: obj=27.3433  max|dSigma|=4.55e-04
+  iter  22: obj=27.3433  max|dSigma|=4.42e-04
+  iter  23: obj=27.3433  max|dSigma|=1.70e-04
+  iter  24: obj=27.3433  max|dSigma|=3.07e-05
+  iter  25: obj=27.3433  max|dSigma|=0.00e+00
+SimpleMKKM   {'ACC': 0.58, 'NMI': 0.57, 'Purity': 0.59, 'ARI': 0.4} {'ACC': 0.02, 'NMI': 0.01, 'Purity': 0.02, 'ARI': 0.01}
+  sigma = [0.0995 0.1304 0.0866 0.1227 0.3051 0.1882 0.0675]
+  obj   = [37.578 32.737 28.473 27.742 27.481 27.4   27.366 27.353 27.348 27.345
+ 27.344 27.344 27.344 27.343 27.343 27.343 27.343 27.343 27.343 27.343
+ 27.343 27.343 27.343 27.343 27.343 27.343]
+saved -> C:\Users\28656\Doubao\chats\2026-12-29\new-chat-1\work\proj\code\..\results\reproduce_flower17.json
